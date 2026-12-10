@@ -3,3 +3,4 @@
 [![E-mail: everton.gabriel@academico.ufpb.br](assets/contato-email.svg)](mailto:everton.gabriel@academico.ufpb.br)
 [![LinkedIn de Everton Gabriel](assets/contato-linkedin.svg)](https://www.linkedin.com/in/everton-gabriel-s-de-almeida-198320308/)
 [![Portfólio de Everton Gabriel](assets/contato-portfolio.svg)](https://gabrielsilva-dtsc.github.io/portfolio-everton-gabriel/)
+[![AWS Builder: badges de Everton Gabriel](assets/contato-aws-builder.svg)](https://builder.aws.com/community/@evertondtsc?tab=badges)
